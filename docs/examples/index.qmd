@@ -64,6 +64,21 @@ Learn the basics of NumPy arrays, including creation, operations, and statistica
 :::
 :::
 
+::: {.g-col-12 .g-col-md-6}
+::: {.card}
+![CSP spatial filter visualization](_assets/csp_filters_thumb){.card-img-top}
+
+::: {.card-body}
+### [Introduction to CSP pipeline](csp_tutorial.ipynb)
+:::
+
+Learn how to implement a CSP pipeline for classification in a simple motor imagery (MI) task. Additionally, some theoretical background on CSP and spatial filters is given.
+
+**Topics**: CSP, spatial filters, motor imagery
+
+**Author**: Juliette van Lohuizen, Tim van de Pol, Matthijs Roosjen, Thyra Hogervorst
+:::
+:::
 :::
 
 ::: {.callout-tip}
